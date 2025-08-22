@@ -1,38 +1,103 @@
-.App {
-  text-align: center;
+.App{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.tab-container {
+  display: flex;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 16px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.tab {
+  padding: 12px 24px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #333;
+  transition: background 0.2s;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.tab:not(:last-child) {
+  margin-right: 8px;
+}
+
+.tab.active {
+  border-bottom: 2px solid #007bff;
+  color: #007bff;
+  font-weight: bold;
+  background: #f9f9f9;
+}
+
+.tab-content {
+  padding: 24px;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.profile-form{
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.radio{
+  cursor: pointer;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Button styles */
+button {
+  padding: 10px 20px;
+  border-radius: 4px;
+  border: 1px solid #007bff;
+  background: #007bff;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 8px 4px;
+  transition: background 0.2s, color 0.2s;
+}
+
+button:hover {
+  background: #0056b3;
+  color: #fff;
+}
+
+/* Input styles */
+input[type="text"],
+input[type="number"],
+input[type="email"] {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus {
+  border-color: #007bff;
+}
+
+/* Radio and Checkbox styles */
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #007bff;
+  cursor: pointer;
+}
+
+label.radio {
+  margin-right: 16px;
+  font-size: 15px;
+  cursor: pointer;
 }
